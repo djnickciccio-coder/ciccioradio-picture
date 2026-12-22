@@ -1,7 +1,7 @@
 $cartellaJazler = "C:\Jazler SOHO\Exports"
 $cartellaRepo = "C:\Users\User\Documents\GitHub\ciccioradio-picture"
-$fileTesto = "C:\Jazler SOHO\Exports\NowOnAir.txt"
-$fileCover = "C:\Jazler SOHO\Exports\CurrentAlbumImage.jpg"
+$fileTesto = "NowOnAir.txt"
+$fileCover = "CurrentAlbumImage.jpg"
 
 while ($true) {
   $srcTesto = Join-Path $cartellaJazler $fileTesto
